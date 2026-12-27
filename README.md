@@ -67,6 +67,7 @@ A curated list of free, browser-based tools that do one thing well — for devel
 - **[PDF24 Tools](https://tools.pdf24.org)** — Free suite for merging, splitting, converting and compressing PDFs.
 - **[Stirling PDF](https://stirlingpdf.io)** — Open-source, self-hostable toolkit covering 50+ PDF operations.
 - **[split.tools](https://split.tools)** — Split images into grids, PDFs by page range, audio on the waveform and video on a timeline.
+- **[PDFCraft](https://freewebapp.pages.dev/pdfcraft)** — Free online PDF toolkit with 135 tools to edit, merge, split, compress, sign and convert PDF files in your browser, no upload, no sign-up.
 
 ## QR & business cards
 
