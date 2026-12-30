@@ -90,3 +90,8 @@ A curated list of free, browser-based tools that do one thing well — for devel
 ## Contributing
 
 Found a free tool that belongs here? Open a pull request. Keep it free (or with a genuinely useful free tier), keep the description to one concrete line, and add it to the right section.
+
+## Home & DIY
+
+- **[HomeCostCalcPro](https://homecostcalcpro.com)** — Free paint, fence, drywall and home cost calculators with material lists, no sign-up.
+
